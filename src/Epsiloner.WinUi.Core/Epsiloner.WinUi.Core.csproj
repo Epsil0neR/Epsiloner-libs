@@ -1,12 +1,13 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFrameworks>net10.0-windows10.0.19041.0</TargetFrameworks>
+		<TargetFrameworks>net11.0-windows10.0.19041.0</TargetFrameworks>
 		<TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
 		<UseWinUI>true</UseWinUI>
+		<EnableMsixTooling>true</EnableMsixTooling>
 		<RootNamespace>Epsiloner.WinUi</RootNamespace>
 		<RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
 		<Nullable>enable</Nullable>
-		<Version>10.0.0</Version>
+		<Version>11.0.0</Version>
 
 		<AssemblyVersion>$(Version)</AssemblyVersion>
 		<FileVersion>$(Version)</FileVersion>
@@ -24,7 +25,7 @@
 
 	<!-- NuGet dependancies -->
 	<ItemGroup Condition="'$(Configuration)' == 'Release'">
-		<PackageReference Include="Epsiloner.Core" Version="9.0.0" />
+		<PackageReference Include="Epsiloner.Core" Version="11.0.0" />
 	</ItemGroup>
 	<ItemGroup Condition="'$(Configuration)' == 'Debug'">
 		<ProjectReference Include="..\Epsiloner.Core\Epsiloner.Core.csproj" />
@@ -38,6 +39,8 @@
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<Copyright>Copyright © Epsil0neR 2024</Copyright>
 		<PackageReleaseNotes>
+			v11.0.0:
+			- Migrate to .NET 11
 			v10.0.0:
 			- Migrate to .NET 10
 			v9.0.0:

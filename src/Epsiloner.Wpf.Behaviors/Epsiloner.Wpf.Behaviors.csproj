@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFramework>net9.0-windows</TargetFramework>
+		<TargetFramework>net11.0-windows</TargetFramework>
 		<UseWpf>True</UseWpf>
 		<Authors>Veniamin Lytkin @ Epsil0neR</Authors>
 		<Company>https://github.com/Epsil0neR</Company>
@@ -11,7 +11,7 @@
 		<AssemblyTitle>$(AssemblyName)</AssemblyTitle>
 		<Description>WPF Behavior related things</Description>
 
-		<Version>9.0.0</Version>
+		<Version>11.0.0</Version>
 		<AssemblyVersion>$(Version)</AssemblyVersion>
 		<FileVersion>$(Version)</FileVersion>
 	</PropertyGroup>
@@ -23,6 +23,8 @@
 		<RepositoryUrl>https://github.com/Epsil0neR/Epsiloner-libs</RepositoryUrl>
 		<PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
 		<PackageReleaseNotes>
+			v11.0.0:
+			- Migrate to .NET 11
 			v9.0.0
 			- Migrate to .NET 9
 			v1.3.0:
@@ -59,7 +61,7 @@
 
 	<!-- NuGet dependancies -->
 	<ItemGroup Condition="'$(Configuration)' == 'Release'">
-		<PackageReference Include="Epsiloner.Wpf.Core" Version="9.0.0" />
+		<PackageReference Include="Epsiloner.Wpf.Core" Version="11.0.0" />
 	</ItemGroup>
 	<ItemGroup Condition="'$(Configuration)' == 'Debug'">
 		<ProjectReference Include="..\Epsiloner.Wpf.Core\Epsiloner.Wpf.Core.csproj" />

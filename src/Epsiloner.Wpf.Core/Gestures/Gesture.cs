@@ -1,6 +1,6 @@
 ﻿using System.Linq;
 using System.Windows.Input;
-using Epsiloner.Helpers;
+using Epsiloner.Extensions;
 
 namespace Epsiloner.Wpf.Gestures
 {

@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Reflection;
 using System.Windows.Controls;
-using Epsiloner.Helpers;
+using Epsiloner.Extensions;
 using Epsiloner.Wpf.Controls;
 
 namespace Epsiloner.Wpf.Attributes
